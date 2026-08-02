@@ -1,1 +1,1 @@
-console.log("dispaly textcontent");
+console.log("display textcontent");
